@@ -128,7 +128,7 @@
 
         <version.jakarta.servlet>6.0.0</version.jakarta.servlet>
         <version.ssh>262</version.ssh>
-        <version.sshd>2.11.0</version.sshd>
+        <version.sshd>2.19.0</version.sshd>
         <version.ftp>3.9.0</version.ftp>
         <version.jsch>0.1.55</version.jsch>
         <version.ailbb.ajj>1.18</version.ailbb.ajj>
